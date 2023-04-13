@@ -5,7 +5,7 @@ Welcome to the cloudbnb wiki!
 
 [cloudbnb Live](https://www.example.com)
 
-- [Feature List](https://github.com/appacademy/bluebird/wiki/feature-list)
+- [Feature List](https://github.com/jvaneyken/cloudbnb/wiki/Feature-List)
 - [Schema](https://github.com/appacademy/bluebird/wiki/schema)
 - [Sample State](https://github.com/appacademy/bluebird/wiki/sample-state)
 - [Frontend routes and components](https://github.com/appacademy/bluebird/wiki/frontend-routes)
