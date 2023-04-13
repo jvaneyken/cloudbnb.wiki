@@ -5,7 +5,7 @@ Cloudbnb, an Airbnb clone, is a web application that enables users to list, disc
 1. ### Hosting
 
 2. ### New account creation, login, and guest/demo login (3 days)
- *  Users can sign up, sign in, log out
+ - Users can sign up, sign in, log out
  - Users can use a demo login to try the site 
  - Certain features are unavailable without logging in (making reservations, writing reviews)
 
