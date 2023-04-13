@@ -8,6 +8,6 @@ Welcome to the cloudbnb wiki!
 - [Feature List](https://github.com/jvaneyken/cloudbnb/wiki/Feature-List)
 - [Schema](https://github.com/jvaneyken/cloudbnb/wiki/Schema)
 - [Sample State](https://github.com/jvaneyken/cloudbnb/wiki/Sample-State)
-- [Frontend routes and components](https://github.com/appacademy/bluebird/wiki/frontend-routes)
+- [Frontend Routes and Components](https://github.com/jvaneyken/cloudbnb/wiki/Frontend-Routes-and-Components)
 - [Backend routes](https://github.com/appacademy/bluebird/wiki/backend-routes)
 
