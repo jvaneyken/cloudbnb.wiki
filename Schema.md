@@ -12,7 +12,38 @@
 |  `created_at` | datetime  | not null  |
 |  `updated_at` | datetime  | not null  |
 
+## listings
+| **column name**  | **data type**  | **details**  |
+|---|---|---|
+| `name`  | string  | not null, indexed  |
+|  user_id |  bigint |  not null, index, foreign_key |
+|   |   |   |
+|   |   |   |
+|   |   |   |
 
+## reservations
+| **column name**  | **data type**  | **details**  |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
 
+## locations
+| **column name**  | **data type**  | **details**  |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
 
-
+## reviews
+| **column name**  | **data type**  | **details**  |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
