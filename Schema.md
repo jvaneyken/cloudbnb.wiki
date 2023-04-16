@@ -18,8 +18,6 @@
 | `heading`  | string  | not null, indexed  |
 |  `user_id` |  bigint |  not null, index, foreign_key |
 |  `location` | string  |  not null |
-|  `reviews` |   |   |
-|   |   |   |
 
 ## reservations
 | **column name**  | **data type**  | **details**  |
