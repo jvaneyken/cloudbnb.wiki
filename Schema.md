@@ -1,7 +1,6 @@
 # Postgres Database Schema
 
 ## `users`
-
 |**column name**   | **data type**  |  **details** |
 |---|---|---|
 | `id`  | bigint  | not null, primary key   |
@@ -27,7 +26,7 @@
 |---|---|---|
 | `id`  | bigint  | not null, primary key   |
 |  `user_id` | integer  |  not null, indexed, foreign key |
-|  `price` | integer  |  not null |
+|  `price_per_night` | integer  |  not null |
 | `check_in_date`  | string | not null  |
 | `check_out_date  | string  |  not null |
 |  `num_guests` | integer  | not null  |
