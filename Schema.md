@@ -43,5 +43,5 @@
 |---|---|---|
 | `id`  | bigint  | not null, primary key   |
 |  `user_id` | integer  | not null, indexed, foreign key  |
-| `date'  | string  | not null  |
+| `date`  | string  | not null  |
 | `body`  | string  |  not null |
