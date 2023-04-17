@@ -36,9 +36,7 @@
 | `id`  | bigint  | not null, primary key   |
 |  `name` | string  | not null  |
 |  `description` | string  | not null  |
-|   |   |   |
-|   |   |   |
-|   |   |   |
+
 
 ## reviews
 | **column name**  | **data type**  | **details**  |
@@ -47,4 +45,3 @@
 |  `user_id` | integer  | not null, indexed, foreign key  |
 | `date'  | string  | not null  |
 | `body`  | string  |  not null |
-|   |   |   |
