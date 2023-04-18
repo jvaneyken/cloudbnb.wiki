@@ -23,7 +23,7 @@
 |  `location` | string  |  not null |
 
 - index on **user_id**, unique: true
-- **user_id** foreign key referencing **user** table primary key
+- **user_id** foreign key referencing **users** table primary key
 - index on **heading**, unique: true
 
 
