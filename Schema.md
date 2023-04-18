@@ -25,8 +25,8 @@
 | `id`  | bigint  | not null, primary key   |
 |  `user_id` | integer  |  not null, indexed, foreign key |
 |  `price_per_night` | integer  |  not null |
-| `check_in_date`  | string | not null  |
-| `check_out_date`  | string  |  not null |
+| `check_in_date`  | date | not null  |
+| `check_out_date`  | date  |  not null |
 |  `num_guests` | integer  | not null  |
 
 
