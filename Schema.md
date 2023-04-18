@@ -13,8 +13,8 @@
 
 - index on `email`, unique: true
 - index on `session_token`, unique: true
-- has_many `reservations`
-- has_many `reviews`
+- `has_many reservations`
+- `has_many reviews`
 
 ## listings
 | **column name**  | **data type**  | **details**  |
@@ -60,4 +60,4 @@
 | `body`  | string  |  not null |
 
 - index on `user_id`
-- belongs_to `user`
+- `belongs_to user`
