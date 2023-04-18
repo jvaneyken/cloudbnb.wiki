@@ -16,7 +16,7 @@
 - `has_many reservations`
 - `has_many reviews`
 
-## listings
+## `listings`
 | **column name**  | **data type**  | **details**  |
 |---|---|---|
 | `id`  | bigint  | not null, primary key   |
@@ -29,7 +29,7 @@
 - index on `heading`, unique: true
 
 
-## reservations
+## `reservations`
 | **column name**  | **data type**  | **details**  |
 |---|---|---|
 | `id`  | bigint  | not null, primary key   |
@@ -43,7 +43,7 @@
 - `user_id` foreign key referencing `users` table primary key
 - belongs_to `user`
 
-## locations
+## `locations`
 | **column name**  | **data type**  | **details**  |
 |---|---|---|
 | `id`  | bigint  | not null, primary key   |
