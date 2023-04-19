@@ -2,10 +2,10 @@
 
 * `/`
   * asdfafd
-* `/`
-  * asdf 
-* `/`
-  * asdfafd
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
 * `/`
   * asdf 
 * `/`
