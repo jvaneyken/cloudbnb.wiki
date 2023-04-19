@@ -1,15 +1,17 @@
 # Frontend Routes and Components
 
 * `/`
-  * asdfafd
+  * ListingsIndex
+  * Home
+  * Navigation
 * `/login`
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/`
-  * asdf 
-* `/`
-  * asdfafd
-* `/`
-  * asdf 
-* `/`
+* `/listings/:id`
+  * ListingsShow
+  * ReservationForm
+  * Reviews
+  * Map
+* `/reservations`
+  * ReservationsIndex
