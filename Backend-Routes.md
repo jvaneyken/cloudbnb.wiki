@@ -15,7 +15,7 @@
 
 ### `reservations`
 - `GET /api/reservations` - return reservations
-- `GET /api/reservations/:id` - return reservations
+- `GET /api/reservations/:id` - return a reservation
 - `POST /api/reservations` - creates a reservation
 - `PATCH /api/reservations/:id` - edit a reservation
 - `DELETE /api/reservations/:id` - delete a reservation
