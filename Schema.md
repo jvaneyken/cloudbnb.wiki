@@ -21,11 +21,9 @@
 |---|---|---|
 | `id`  | bigint  | not null, primary key   |
 | `heading`  | string  | not null, indexed  |
-|  `user_id` |  bigint |  not null, indexed, foreign_key |
 |  `location` | string  |  not null |
+|  `price_per_night` | integer  |  not null |
 
-- index on `user_id`, unique: true
-- `user_id` foreign key referencing `users` table primary key
 - index on `heading`, unique: true
 
 
@@ -34,7 +32,6 @@
 |---|---|---|
 | `id`  | bigint  | not null, primary key   |
 |  `user_id` | integer  |  not null, indexed, foreign key |
-|  `price_per_night` | integer  |  not null |
 | `check_in_date`  | date | not null  |
 | `check_out_date`  | date  |  not null |
 |  `num_guests` | integer  | not null  |
