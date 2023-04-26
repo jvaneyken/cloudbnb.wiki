@@ -22,7 +22,7 @@
 | `id`  | bigint  | not null, primary key   |
 | `heading`  | string  | not null, indexed  |
 |  `location` | string  |  not null |
-|  `price_per_night` | integer  |  not null |
+|  `price` | integer  |  not null |
 
 - index on `heading`, unique: true
 
