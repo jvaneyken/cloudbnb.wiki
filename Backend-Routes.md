@@ -12,7 +12,7 @@
 
 ### `listings`
 - `GET /api/listings` - returns listings
-- 'GET /api/listings/:id` returns a listing
+- `GET /api/listings/:id` - returns a listing
 
 ### `reservations`
 - `GET /api/reservations` - return reservations
