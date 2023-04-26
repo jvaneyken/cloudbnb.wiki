@@ -23,6 +23,10 @@
 | `heading`  | string  | not null, indexed  |
 |  `location` | string  |  not null |
 |  `price` | integer  |  not null |
+| `num_guests`  | int  | not null |
+| `num_bedrooms`  | int  | not null |
+| `num_beds`  | int  | not null |
+| `num_baths`  | int  | not null |
 
 - index on `heading`, unique: true
 
